@@ -1,0 +1,110 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212; /* Fundo escuro para destacar */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.conteudo-principal {
+    background-color: #1e1e1e;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+}
+
+.titulo-principal {
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    color: #00ff88; /* Verde neon */
+}
+
+/* Estilo dos Botões (Abas) */
+.botoes {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.botao {
+    background-color: #333;
+    color: #ccc;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #444;
+}
+
+.botao.ativo {
+    background-color: #00ff88;
+    color: #121212;
+    font-weight: bold;
+}
+
+/* Lógica de exibição das abas */
+.aba-conteudo {
+    display: none; /* Esconde todas por padrão */
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.aba-conteudo.ativo {
+    display: block; /* Mostra apenas a que tem a classe 'ativo' */
+}
+
+.aba-conteudo-titulo-principal {
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+}
+
+/* Estilo do Cronômetro */
+.contador {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+}
+
+.contador-digito {
+    background: #252525;
+    padding: 15px;
+    border-radius: 10px;
+    min-width: 80px;
+    border-bottom: 4px solid #00ff88;
+}
+
+.contador-digito span {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.contador-texto {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #888;
+}
+
+/* Animação suave ao trocar de aba */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
